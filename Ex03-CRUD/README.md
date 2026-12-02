@@ -21,3 +21,10 @@ python manage.py migrate
 python manage.py runserver 8002
 ```
 Open http://127.0.0.1:8002/.
+
+
+## Output Screenshot
+
+![Student CRUD application output](./Screenshot%202026-12-02%20212830.png)
+
+The screenshot above shows the application output for this practical.
