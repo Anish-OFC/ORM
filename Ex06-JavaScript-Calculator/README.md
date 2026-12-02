@@ -27,8 +27,7 @@ The project contains these files:
 ## OUTPUT
 The calculator accepts numbers and arithmetic operators. It displays the entered expression and calculated result. It also handles invalid calculations and division by zero.
 
-<!-- Add the calculator output screenshot here after testing. -->
+![Calculator Output](output.png)
 
 ## RESULT
 Thus, a JavaScript calculator was created successfully using HTML, CSS and JavaScript.
-
