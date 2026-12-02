@@ -36,3 +36,8 @@ The Django ORM application creates the food-order table and stores ten sample fo
 The screenshot below is the full, uncropped screenshot from the local PC, showing the ten food orders in Django Admin.
 
 ![Full Django Admin screenshot](Screenshot%202026-12-02%20210109.png)
+
+
+## Ex 03 – Student CRUD using Django
+
+See the complete [Student CRUD application](Ex03-CRUD/README.md) with create, read, update and delete operations.
