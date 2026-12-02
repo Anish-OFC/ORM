@@ -8,7 +8,7 @@ To create a simple restaurant website named Little Lemon using HTML and CSS.
 ## ALGORITHM
 1. Create the home page.
 2. Add links to Home, Menu, Administration and Contact Us pages.
-3. Add food items and their prices in the menu page.
+3. Add twelve food items and their prices in the menu page.
 4. Add six staff members with photos and designations.
 5. Add the restaurant address, phone number and email.
 6. Apply CSS to change the colours and design of the website.
@@ -36,7 +36,7 @@ The completed Little Lemon Restaurant website is shown below.
 
 ![Little Lemon Restaurant website output](./output.jpg)
 
-The website contains four pages: Home, Menu, Administration and Contact Us.
+The website contains four pages: Home, Menu, Administration and Contact Us. The Menu page displays twelve food items.
 
 ## RESULT
 Thus, the Little Lemon Restaurant website was created successfully using HTML and CSS.
