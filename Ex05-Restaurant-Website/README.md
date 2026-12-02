@@ -119,7 +119,7 @@ body{margin:0;background:var(--page);color:var(--text);font-family:Georgia,"Time
 ## OUTPUT
 The completed Little Lemon Restaurant website is shown below.
 
-![Little Lemon Restaurant website output](./output.png)
+![Little Lemon Restaurant website output](./output.jpg)
 
 The website includes Home, Menu, Administration and Contact Us pages.
 
