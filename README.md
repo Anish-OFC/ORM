@@ -1,43 +1,75 @@
-# Ex 02 - Django ORM Food Delivery Application
+# EX.No: 02 DEVELOP A DJANGO ORM FOOD DELIVERY APPLICATION
 
-## Aim
-Develop a Django application to manage an online food delivery platform using Object Relational Mapping (ORM).
+## Date
+02-12-2026
 
-## Database design
-Table: `orders_foodorder`
+## AIM
 
-| Field | Type | Description |
-|---|---|---|
-| id | BigAutoField | Primary key |
-| customer_name | CharField | Customer name |
-| food_item | CharField | Food item |
-| quantity | PositiveIntegerField | Quantity |
-| price | DecimalField | Price |
-| delivery_address | TextField | Delivery address |
-| order_status | CharField | Pending, Preparing or Delivered |
+To develop a Django application for an online food delivery platform using Django Object Relational Mapping (ORM) and manage food order records through the Django Admin interface.
 
-## Run locally
-1. `python -m venv .venv`
-2. `.venv\\Scripts\\activate`
-3. `pip install Django==5.2.8`
-4. `python manage.py makemigrations`
-5. `python manage.py migrate`
-6. `python manage.py populate_orders`
-7. `python manage.py createsuperuser`
-8. `python manage.py runserver`
-9. Open `http://127.0.0.1:8000/admin/` and sign in.
+## ALGORITHM
 
-The `populate_orders` command inserts ten sample orders. Django automatically creates the primary key `id`.
+1. Create a Django project and an application named `orders`.
+2. Add the `orders` application to `INSTALLED_APPS`.
+3. Define the `FoodOrder` model with customer name, food item, quantity, price, delivery address and order status fields.
+4. Use Django's automatically generated primary key for each food order.
+5. Register the `FoodOrder` model in the Django Admin interface.
+6. Create and apply migrations to generate the database table.
+7. Create a management command to insert ten sample food orders.
+8. Run the Django development server.
+9. Open the Django Admin page and sign in.
+10. View and verify the ten food order records.
 
-## Result
-The Django ORM application creates the food-order table and stores ten sample food orders in SQLite.
+## PROGRAM
 
-## Admin output screenshot
-The screenshot below is the full, uncropped screenshot from the local PC, showing the ten food orders in Django Admin.
+The application is developed using Python, Django ORM and SQLite.
 
-![Full Django Admin screenshot](Screenshot%202026-12-02%20210109.png)
+**Database table:** `orders_foodorder`
+
+**Model fields:**
+
+| Field | Type |
+|---|---|
+| id | BigAutoField (Primary Key) |
+| customer_name | CharField |
+| food_item | CharField |
+| quantity | PositiveIntegerField |
+| price | DecimalField |
+| delivery_address | TextField |
+| order_status | CharField |
+
+**Project files:**
+- [FoodOrder model](./orders/models.py)
+- [Django Admin configuration](./orders/admin.py)
+- [Command to populate ten orders](./orders/management/commands/populate_orders.py)
+- [Django project settings](./fooddelivery/settings.py)
+
+**Run the application (Windows):**
+
+```powershell
+python -m venv .venv
+.venv\\Scripts\\activate
+pip install Django==5.2.8
+python manage.py makemigrations
+python manage.py migrate
+python manage.py populate_orders
+python manage.py createsuperuser
+python manage.py runserver
+```
+
+Open http://127.0.0.1:8000/admin/ and sign in to view the orders.
+
+## OUTPUT
+
+The Django Admin page displays ten food order records with customer names, food items, quantities, prices, delivery addresses and order statuses.
+
+![Django Admin output showing ten food orders](./Screenshot%202026-12-02%20210109.png)
+
+## RESULT
+
+The Django ORM food delivery application was successfully developed. The `orders_foodorder` table was created in SQLite and populated with ten sample food orders, which were displayed in the Django Admin interface.
 
 
 ## Ex 03 – Student CRUD using Django
 
-See the complete [Student CRUD application](Ex03-CRUD/README.md) with create, read, update and delete operations.
+See the [Ex 03 Student CRUD application](./Ex03-CRUD/README.md).
