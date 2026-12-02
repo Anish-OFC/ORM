@@ -33,6 +33,6 @@ The `populate_orders` command inserts ten sample orders. Django automatically cr
 The Django ORM application creates the food-order table and stores ten sample food orders in SQLite.
 
 ## Admin output screenshot
-The screenshot below shows the ten food orders displayed in Django Admin.
+The screenshot below is the full, uncropped screenshot from the local PC, showing the ten food orders in Django Admin.
 
-![Django Admin showing 10 food orders](fooddelivery_admin_screenshot.png)
+![Full Django Admin screenshot](Screenshot%202026-12-02%20210109.png)
