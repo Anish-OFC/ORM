@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Canvas - Drawing App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">HTML CANVAS • CSS • JAVASCRIPT</p>
+      <h1>Creative Canvas</h1>
+      <p class="subtitle">A simple space to turn ideas into drawings.</p>
+    </div>
+    <div class="top-mark">✦</div>
+  </header>
+
+  <main class="app">
+    <section class="toolbar" aria-label="Drawing tools">
+      <div class="control">
+        <label for="shape">Drawing tool</label>
+        <select id="shape">
+          <option value="freehand">Freehand</option>
+          <option value="line">Line</option>
+          <option value="rectangle">Rectangle</option>
+          <option value="circle">Circle</option>
+          <option value="eraser">Eraser</option>
+        </select>
+      </div>
+
+      <div class="control">
+        <label for="color">Drawing colour</label>
+        <input id="color" type="color" value="#49645a">
+      </div>
+
+      <div class="control width-control">
+        <label for="lineWidth">Line width <span id="widthValue">5 px</span></label>
+        <input id="lineWidth" type="range" min="1" max="30" value="5">
+      </div>
+
+      <button id="clearBtn" class="clear-btn" type="button">Clear canvas</button>
+    </section>
+
+    <section class="canvas-card">
+      <div class="canvas-heading">
+        <div>
+          <h2>Your drawing board</h2>
+          <p>Choose a tool, then drag on the canvas.</p>
+        </div>
+        <span class="live-dot">READY</span>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="drawingCanvas" width="1200" height="700" aria-label="Drawing canvas"></canvas>
+      </div>
+      <div class="canvas-footer">
+        <span>Tip: Select Eraser to remove part of your drawing.</span>
+        <span>Made with HTML Canvas</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>CREATIVE CANVAS <span>•</span> DRAW SOMETHING GOOD</footer>
+  <script src="script.js"></script>
+</body>
+</html>
