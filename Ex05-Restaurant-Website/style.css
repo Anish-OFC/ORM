@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+:root{--page:#edf0ef;--green:#49645a;--nav:#303030;--peach:#f5e4d3;--text:#171717}
+body{margin:0;background:var(--page);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+.brand{height:220px;display:flex;justify-content:center;align-items:center;padding:20px}
+.brand-link{display:flex;align-items:center;gap:28px;text-decoration:none;color:var(--green)}
+.lemon-mark{width:86px;height:122px;display:flex;align-items:center;justify-content:center;background:var(--green);color:var(--page);font-family:Arial,sans-serif;font-size:100px;line-height:1;transform:rotate(-25deg);border-radius:65% 35% 60% 40%;position:relative}
+.lemon-mark:after{content:"";position:absolute;width:28px;height:18px;border:3px solid var(--page);border-radius:100% 0 100% 0;top:7px;right:7px;transform:rotate(25deg)}
+.brand-name{font-family:Georgia,serif;font-size:clamp(2rem,4.2vw,3rem);font-weight:bold;letter-spacing:8px;color:var(--green)}
+.wrap{width:calc(100% - 10%);max-width:1200px;margin:0 auto}
+.nav{width:calc(100% - 10%);max-width:1200px;margin:0 auto 36px;background:var(--nav);border-radius:18px;display:flex;justify-content:space-around;align-items:center;min-height:54px;padding:5px 12px;gap:10px}
+.nav a{color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:1.1rem;padding:9px 16px;border-radius:10px}
+.nav a:hover,.nav a.active{color:#f5d77c}
+.banner{height:205px;border-radius:19px;overflow:hidden;display:flex;align-items:flex-end;padding:22px 24px;color:white;background:linear-gradient(90deg,rgba(25,28,27,.62),rgba(25,28,27,.2)),url("https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1600&auto=format&fit=crop") center 48%/cover}
+.banner h1{font-size:clamp(2rem,4vw,2.8rem);margin:0 0 12px;color:white}.banner p{max-width:780px;margin:0;font-size:.98rem;font-weight:bold}
+.home-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:18px 0 24px}
+.home-card{background:var(--peach);border-radius:20px;padding:18px;min-width:0}
+.home-card h2{font-size:1.55rem;margin:8px 0 28px;color:#111}
+.home-card img{width:100%;height:195px;object-fit:cover;display:block;margin-bottom:22px}
+.home-card p{font-size:.98rem;margin:0 0 18px}
+.home-card a{color:#0000b8;text-decoration:underline}
+.hours{padding-left:24px;margin-top:18px;list-style:none}
+.page{padding-bottom:5px}.page-banner{background:var(--peach);padding:25px 30px;border-radius:18px;margin-bottom:24px}.page-banner h1{margin:0;color:#172b23;font-size:2.5rem}.page-banner p{margin:5px 0 0}
+.menu-section h2{font-size:1.8rem;margin:28px 0 14px}.food-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.food-card,.team-card,.contact-card{background:var(--peach);border-radius:18px;padding:18px}.food-card img{width:100%;height:190px;object-fit:cover}.food-card h3,.team-card h3{font-size:1.3rem;margin:10px 0 3px}.food-card p{margin:3px 0 8px}.food-card b{color:var(--green)}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.team-card{text-align:center}.team-card img{width:100%;height:250px;object-fit:cover}.team-card p{margin:0 0 8px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-card h2{margin-top:0}.contact-card p{margin:16px 0}.message-card{display:flex;flex-direction:column;justify-content:center}.contact-button{display:inline-block;width:max-content;background:var(--nav);color:white;padding:10px 22px;border-radius:8px;text-decoration:none}
+.footer{width:calc(100% - 10%);max-width:1200px;margin:15px auto 0;min-height:150px;display:grid;grid-template-columns:100px 1fr;grid-template-rows:85px 50px;align-items:center;column-gap:28px;padding:0 18px}
+.footer-mark{width:74px;height:74px;border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font-size:2.2rem;color:var(--green)}
+.footer-line{height:2px;background:#444;width:100%}.footer p{grid-column:1/3;text-align:center;color:#5869ce;margin:10px 0}.footer strong{color:#c62828}
+@media(max-width:800px){.brand{height:170px}.lemon-mark{width:60px;height:88px;font-size:72px}.brand-name{letter-spacing:4px}.nav{flex-wrap:wrap;justify-content:center}.nav a{font-size:.95rem}.home-cards{grid-template-columns:1fr}.home-card img{height:230px}.team-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.wrap,.nav,.footer{width:92%}.brand{height:140px}.brand-link{gap:15px}.lemon-mark{width:45px;height:68px;font-size:56px}.brand-name{font-size:1.45rem;letter-spacing:2px}.nav{margin-bottom:22px}.nav a{padding:7px 9px;font-size:.86rem}.banner{height:230px;padding:18px}.banner p{font-size:.87rem}.food-grid,.team-grid,.contact-grid{grid-template-columns:1fr}.footer{grid-template-columns:70px 1fr;column-gap:15px}}
